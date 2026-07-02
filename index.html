@@ -1,1 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard - Avestruz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="flashcard-container" onclick="this.querySelector('.flashcard').classList.toggle('flipped')">
+        <div class="flashcard" id="card">
+            <!-- Frente -->
+            <div class="front">
+                <div class="image-container">
+                    <div class="title">AVESTRUZ</div>
+                    <div class="question">Que ave é essa?</div>
+                </div>
+                <div class="footer">Clique para virar • Biologia / Zoologia</div>
+            </div>
+            
+            <!-- Verso -->
+            <div class="back">
+                <div class="content">
+                    <h2>AVESTRUZ</h2>
+                    
+                    <div class="info-item">
+                        <span class="label">Nome Científico</span>
+                        <span class="value">Struthio camelus</span>
+                    </div>
+                    
+                    <div class="info-item">
+                        <span class="label">Grupo</span>
+                        <span class="value">Ave não voadora (Ratita)</span>
+                    </div>
+                    
+                    <div class="info-item">
+                        <span class="label">Curiosidade Principal</span>
+                        <span class="value">É a maior e mais pesada ave do mundo. Não voa, mas corre a até 70 km/h.</span>
+                    </div>
+                    
+                    <div class="info-item">
+                        <span class="label">Características Físicas</span>
+                        <span class="value">Pernas longas e fortes, pescoço comprido e ovos gigantes (os maiores do reino animal).</span>
+                    </div>
+                    
+                    <div class="info-item">
+                        <span class="label">Habitat</span>
+                        <span class="value">Savanas e regiões semidesérticas da África.</span>
+                    </div>
+                    
+                    <div class="info-item">
+                        <span class="label">Mito Detonado</span>
+                        <span class="value">Eles não escondem a cabeça na terra por medo; encostam no chão para camuflagem ou cuidar dos ovos.</span>
+                    </div>
+                </div>
+                <div class="footer">Vire para ver a imagem • Estude mais!</div>
+            </div>
+        </div>
+    </div>
 
+    <script>
+        document.addEventListener('keydown', function(e) {
+            if (e.key === " " || e.key === "Enter") {
+                document.getElementById('card').classList.toggle('flipped');
+            }
+        });
+    </script>
+</body>
+</html>
