@@ -3,65 +3,156 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Flashcard - Avestruz</title>
+    <title>Flashcards - Avestruz | Biologia</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="flashcard-container" onclick="this.querySelector('.flashcard').classList.toggle('flipped')">
-        <div class="flashcard" id="card">
-            <!-- Frente -->
-            <div class="front">
-                <div class="image-container">
+    <header>
+        <h1>🦒 Flashcards Educativos - Avestruz</h1>
+        <p>Clique em cada cartão para virar • Estude Zoologia de forma divertida!</p>
+    </header>
+
+    <div class="grid">
+        <!-- Flashcard 1 -->
+        <div class="flashcard-container">
+            <div class="flashcard" id="card1">
+                <div class="front">
+                    <div class="image-container" style="background-image: url('https://picsum.photos/id/1015/800/600')"></div>
                     <div class="title">AVESTRUZ</div>
                     <div class="question">Que ave é essa?</div>
+                    <div class="footer">1/6 • Clique para virar</div>
                 </div>
-                <div class="footer">Clique para virar • Biologia / Zoologia</div>
+                <div class="back">
+                    <div class="content">
+                        <h2>AVESTRUZ</h2>
+                        <div class="info-item"><span class="label">Nome Científico</span><span class="value">Struthio camelus</span></div>
+                        <div class="info-item"><span class="label">Grupo</span><span class="value">Ave não voadora (Ratita)</span></div>
+                        <div class="info-item"><span class="label">Curiosidade</span><span class="value">Maior ave do mundo. Corre até 70 km/h!</span></div>
+                    </div>
+                    <div class="footer">Vire novamente</div>
+                </div>
             </div>
-            
-            <!-- Verso -->
-            <div class="back">
-                <div class="content">
-                    <h2>AVESTRUZ</h2>
-                    
-                    <div class="info-item">
-                        <span class="label">Nome Científico</span>
-                        <span class="value">Struthio camelus</span>
-                    </div>
-                    
-                    <div class="info-item">
-                        <span class="label">Grupo</span>
-                        <span class="value">Ave não voadora (Ratita)</span>
-                    </div>
-                    
-                    <div class="info-item">
-                        <span class="label">Curiosidade Principal</span>
-                        <span class="value">É a maior e mais pesada ave do mundo. Não voa, mas corre a até 70 km/h.</span>
-                    </div>
-                    
-                    <div class="info-item">
-                        <span class="label">Características Físicas</span>
-                        <span class="value">Pernas longas e fortes, pescoço comprido e ovos gigantes (os maiores do reino animal).</span>
-                    </div>
-                    
-                    <div class="info-item">
-                        <span class="label">Habitat</span>
-                        <span class="value">Savanas e regiões semidesérticas da África.</span>
-                    </div>
-                    
-                    <div class="info-item">
-                        <span class="label">Mito Detonado</span>
-                        <span class="value">Eles não escondem a cabeça na terra por medo; encostam no chão para camuflagem ou cuidar dos ovos.</span>
-                    </div>
+        </div>
+
+        <!-- Flashcard 2 -->
+        <div class="flashcard-container">
+            <div class="flashcard" id="card2">
+                <div class="front">
+                    <div class="image-container" style="background-image: url('https://picsum.photos/id/102/800/600')"></div>
+                    <div class="title">OVOS</div>
+                    <div class="question">Qual o tamanho dos ovos?</div>
+                    <div class="footer">2/6</div>
                 </div>
-                <div class="footer">Vire para ver a imagem • Estude mais!</div>
+                <div class="back">
+                    <div class="content">
+                        <h2>OVOS DA AVESTRUZ</h2>
+                        <div class="info-item"><span class="label">Tamanho</span><span class="value">Até 19 cm e 1,9 kg</span></div>
+                        <div class="info-item"><span class="label">Equivalência</span><span class="value">Equivale a ~25 ovos de galinha</span></div>
+                        <div class="info-item"><span class="label">Curiosidade</span><span class="value">Maiores ovos do reino animal</span></div>
+                    </div>
+                    <div class="footer">Vire novamente</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Flashcard 3 -->
+        <div class="flashcard-container">
+            <div class="flashcard" id="card3">
+                <div class="front">
+                    <div class="image-container" style="background-image: url('https://picsum.photos/id/201/800/600')"></div>
+                    <div class="title">VELOCIDADE</div>
+                    <div class="question">Quão rápido corre?</div>
+                    <div class="footer">3/6</div>
+                </div>
+                <div class="back">
+                    <div class="content">
+                        <h2>VELOCIDADE</h2>
+                        <div class="info-item"><span class="label">Velocidade máxima</span><span class="value">70 km/h em curtas distâncias</span></div>
+                        <div class="info-item"><span class="label">Manutenção</span><span class="value">30-50 km/h por longos períodos</span></div>
+                        <div class="info-item"><span class="label">Adaptacao</span><span class="value">Pernas fortes com apenas 2 dedos</span></div>
+                    </div>
+                    <div class="footer">Vire novamente</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Flashcard 4 -->
+        <div class="flashcard-container">
+            <div class="flashcard" id="card4">
+                <div class="front">
+                    <div class="image-container" style="background-image: url('https://picsum.photos/id/251/800/600')"></div>
+                    <div class="title">HABITAT</div>
+                    <div class="question">Onde vive?</div>
+                    <div class="footer">4/6</div>
+                </div>
+                <div class="back">
+                    <div class="content">
+                        <h2>HABITAT</h2>
+                        <div class="info-item"><span class="label">Localização</span><span class="value">Savanas e semidesertos da África</span></div>
+                        <div class="info-item"><span class="label">Clima</span><span class="value">Regiões quentes e secas</span></div>
+                        <div class="info-item"><span class="label">Convivência</span><span class="value">Vive em grupos com zebras e girafas</span></div>
+                    </div>
+                    <div class="footer">Vire novamente</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Flashcard 5 -->
+        <div class="flashcard-container">
+            <div class="flashcard" id="card5">
+                <div class="front">
+                    <div class="image-container" style="background-image: url('https://picsum.photos/id/866/800/600')"></div>
+                    <div class="title">MITO</div>
+                    <div class="question">Eles escondem a cabeça?</div>
+                    <div class="footer">5/6</div>
+                </div>
+                <div class="back">
+                    <div class="content">
+                        <h2>MITO DETONADO</h2>
+                        <div class="info-item"><span class="label">Realidade</span><span class="value">Não escondem a cabeça por medo</span></div>
+                        <div class="info-item"><span class="label">Comportamento</span><span class="value">Abaixam a cabeça para camuflagem ou cuidar dos ovos</span></div>
+                    </div>
+                    <div class="footer">Vire novamente</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Flashcard 6 -->
+        <div class="flashcard-container">
+            <div class="flashcard" id="card6">
+                <div class="front">
+                    <div class="image-container" style="background-image: url('https://picsum.photos/id/1005/800/600')"></div>
+                    <div class="title">CARACTERÍSTICAS</div>
+                    <div class="question">Principais traços?</div>
+                    <div class="footer">6/6</div>
+                </div>
+                <div class="back">
+                    <div class="content">
+                        <h2>CARACTERÍSTICAS</h2>
+                        <div class="info-item"><span class="label">Físicas</span><span class="value">Pescoço longo, pernas fortes, asas pequenas</span></div>
+                        <div class="info-item"><span class="label">Alimentação</span><span class="value">Onívora (plantas, sementes, insetos)</span></div>
+                        <div class="info-item"><span class="label">Visão</span><span class="value">Excelente visão (maior que a de um binóculo)</span></div>
+                    </div>
+                    <div class="footer">Vire novamente</div>
+                </div>
             </div>
         </div>
     </div>
 
     <script>
-        document.addEventListener('keydown', function(e) {
-            if (e.key === " " || e.key === "Enter") {
-                document.getElementById('card').classList.toggle('flipped');
+        // Clique para virar cada cartão
+        document.querySelectorAll('.flashcard-container').forEach(container => {
+            container.addEventListener('click', () => {
+                container.querySelector('.flashcard').classList.toggle('flipped');
+            });
+        });
+
+        // Tecla Espaço para virar o último cartão focado
+        document.addEventListener('keydown', (e) => {
+            if (e.key === " ") {
+                const active = document.activeElement.closest('.flashcard-container') || 
+                              document.querySelector('.flashcard-container:hover');
+                if (active) active.querySelector('.flashcard').classList.toggle('flipped');
             }
         });
     </script>
